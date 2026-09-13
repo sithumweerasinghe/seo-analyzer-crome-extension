@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Master Pro</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══ LEFT NAV RAIL ════════════════════════════════════════════ -->
+  <nav id="nav">
+    <div class="nav-logo">
+      <img src="../icons/icon-48.png" alt="SEO Master Pro">
+    </div>
+
+    <button class="nav-btn active" data-panel="dashboard" id="nav-dashboard" title="">
+      🏠<span class="tooltip">Dashboard</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- On-Page -->
+    <button class="nav-btn" data-panel="onpage" title="">
+      📄<span class="tooltip">On-Page SEO</span>
+    </button>
+    <button class="nav-btn" data-panel="keywords" title="">
+      🔑<span class="tooltip">Keywords</span>
+    </button>
+    <button class="nav-btn" data-panel="readability" title="">
+      📖<span class="tooltip">Readability</span>
+    </button>
+    <button class="nav-btn" data-panel="content" title="">
+      📝<span class="tooltip">Content Quality</span>
+    </button>
+    <button class="nav-btn" data-panel="images" title="">
+      🖼️<span class="tooltip">Image SEO</span>
+    </button>
+    <button class="nav-btn" data-panel="schema" title="">
+      📊<span class="tooltip">Schema / JSON-LD</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- Previews -->
+    <button class="nav-btn" data-panel="serp" title="">
+      👁️<span class="tooltip">SERP Preview</span>
+    </button>
+    <button class="nav-btn" data-panel="social" title="">
+      📱<span class="tooltip">Social Preview</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- Technical -->
+    <button class="nav-btn" data-panel="technical" title="">
+      ⚙️<span class="tooltip">Technical SEO</span>
+    </button>
+    <button class="nav-btn" data-panel="robots" title="">
+      🤖<span class="tooltip">Robots & Sitemap</span>
+    </button>
+    <button class="nav-btn" data-panel="redirects" title="">
+      ↩️<span class="tooltip">Redirects</span>
+    </button>
+    <button class="nav-btn" data-panel="headers" title="">
+      📡<span class="tooltip">HTTP Headers</span>
+    </button>
+    <button class="nav-btn" data-panel="canonical" title="">
+      🔗<span class="tooltip">Canonical</span>
+    </button>
+    <button class="nav-btn" data-panel="hreflang" title="">
+      🌐<span class="tooltip">Hreflang</span>
+    </button>
+    <button class="nav-btn" data-panel="jsdiff" title="">
+      🔍<span class="tooltip">JS SEO Diff</span>
+    </button>
+    <button class="nav-btn" data-panel="domhealth" title="">
+      🏗️<span class="tooltip">DOM Health</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- Performance -->
+    <button class="nav-btn" data-panel="pagespeed" title="">
+      ⚡<span class="tooltip">PageSpeed / CWV</span>
+    </button>
+    <button class="nav-btn" data-panel="resources" title="">
+      📦<span class="tooltip">Resources</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- Links -->
+    <button class="nav-btn" data-panel="links" title="">
+      🔗<span class="tooltip">Link Checker</span>
+    </button>
+    <button class="nav-btn" data-panel="backlinks" title="">
+      🏅<span class="tooltip">Backlinks & DA</span>
+    </button>
+    <button class="nav-btn" data-panel="linkgraph" title="">
+      🕸️<span class="tooltip">Link Graph</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <!-- Advanced -->
+    <button class="nav-btn" data-panel="location" title="">
+      📍<span class="tooltip">Location Simulator</span>
+    </button>
+    <button class="nav-btn" data-panel="eeat" title="">
+      🏆<span class="tooltip">E-E-A-T & Local SEO</span>
+    </button>
+    <button class="nav-btn" data-panel="competitor" title="">
+      🆚<span class="tooltip">Competitor Compare</span>
+    </button>
+    <button class="nav-btn" data-panel="snippets" title="">
+      ⭐<span class="tooltip">Featured Snippets</span>
+    </button>
+    <button class="nav-btn" data-panel="amp" title="">
+      ⚡<span class="tooltip">AMP Validator</span>
+    </button>
+
+    <div class="nav-divider"></div>
+
+    <button class="nav-btn" data-panel="export" title="">
+      📤<span class="tooltip">Export Report</span>
+    </button>
+    <button class="nav-btn" data-panel="history" title="">
+      🕐<span class="tooltip">Scan History</span>
+    </button>
+    <button class="nav-btn" data-panel="settings" title="">
+      ⚙️<span class="tooltip">Settings</span>
+    </button>
+  </nav>
+
+  <!-- ═══ MAIN CONTENT ════════════════════════════════════════════ -->
+  <main id="content">
+    <div id="panel-container">
+      <!-- Panels are dynamically rendered here -->
+      <div class="loading-state" id="initial-loading">
+        <div class="spinner"></div>
+        <p>Initializing SEO Master Pro…</p>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<script src="sidepanel.js" type="module"></script>
+</body>
+</html>

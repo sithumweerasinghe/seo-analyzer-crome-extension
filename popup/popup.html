@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Master Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="popup-app">
+    <!-- Header -->
+    <div class="popup-header">
+      <img src="../icons/icon-48.png" alt="SEO Master Pro" class="popup-logo">
+      <div class="popup-title">
+        <span class="popup-name">SEO Master Pro</span>
+        <span class="popup-subtitle" id="popup-domain">Loading...</span>
+      </div>
+    </div>
+
+    <!-- Score Ring -->
+    <div class="score-wrap" id="score-wrap">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="quick-stats" id="quick-stats" style="display:none">
+      <div class="qs-item" id="qs-words">
+        <span class="qs-val">—</span>
+        <span class="qs-label">Words</span>
+      </div>
+      <div class="qs-item" id="qs-links">
+        <span class="qs-val">—</span>
+        <span class="qs-label">Links</span>
+      </div>
+      <div class="qs-item" id="qs-imgs">
+        <span class="qs-val">—</span>
+        <span class="qs-label">Images</span>
+      </div>
+    </div>
+
+    <!-- Open Side Panel Button -->
+    <button id="open-panel-btn" class="open-panel-btn">
+      🔍 Open Full SEO Analyzer
+    </button>
+
+    <!-- Quick Checks -->
+    <div id="quick-checks" class="quick-checks" style="display:none"></div>
+
+    <!-- Footer -->
+    <div class="popup-footer">
+      <button id="settings-btn" class="footer-btn">⚙️ Settings</button>
+      <button id="rescan-btn" class="footer-btn">↻ Re-scan</button>
+    </div>
+  </div>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "SEO Master Pro",
+  "short_name": "SEO Pro",
+  "version": "1.0.0",
+  "description": "Full-featured SEO analyzer: on-page audit, SERP preview, technical SEO, PageSpeed, schema validator, keyword analysis, backlinks, hreflang, and 25+ more tools.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "SEO Master Pro"
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting",
+    "sidePanel",
+    "notifications",
+    "alarms"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "web_accessible_resources": [
+    {
+      "resources": ["sidepanel/*", "modules/*", "assets/*", "utils/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "options_page": "settings/settings.html"
+}

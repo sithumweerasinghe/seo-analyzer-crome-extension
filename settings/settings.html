@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Master Pro — Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<div id="settings-app">
+  <header class="settings-header">
+    <img src="../icons/icon-48.png" alt="SEO Master Pro" class="settings-logo">
+    <div>
+      <h1>SEO Master Pro</h1>
+      <p>Settings & Configuration</p>
+    </div>
+  </header>
+
+  <main class="settings-body">
+
+    <!-- API Keys -->
+    <section class="settings-section">
+      <h2 class="section-title">🔑 API Keys</h2>
+
+      <div class="field-group">
+        <label for="google-key">Google API Key</label>
+        <div class="field-desc">Used for PageSpeed Insights unlimited requests. <a href="https://console.cloud.google.com/apis/credentials" target="_blank">Get free key →</a></div>
+        <div class="field-row">
+          <input type="password" id="google-key" class="settings-input" placeholder="AIzaSy...">
+          <button class="toggle-btn" id="toggle-google-key">👁️</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="opr-key">OpenPageRank API Key</label>
+        <div class="field-desc">For domain authority & backlink data. <a href="https://www.openpagerank.com/" target="_blank">Get free key →</a></div>
+        <div class="field-row">
+          <input type="password" id="opr-key" class="settings-input" placeholder="Your OpenPageRank key">
+          <button class="toggle-btn" id="toggle-opr-key">👁️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preferences -->
+    <section class="settings-section">
+      <h2 class="section-title">⚙️ Preferences</h2>
+
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-label">Scan on page load</div>
+          <div class="toggle-desc">Auto-analyze when you open the side panel</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="pref-scanload">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-label">Show score in badge</div>
+          <div class="toggle-desc">Display SEO score number on extension icon</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="pref-badge" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="settings-section">
+      <h2 class="section-title">ℹ️ About</h2>
+      <div class="about-box">
+        <div class="about-name">SEO Master Pro</div>
+        <div class="about-version">Version 1.0.0</div>
+        <div class="about-desc">
+          A full-featured Chrome Extension with 25+ SEO analysis modules including on-page SEO, technical audit, Core Web Vitals, SERP preview, schema validation, hreflang checker, JS SEO diff, competitor comparison, and more.
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a href="https://developers.google.com/search/docs" target="_blank" class="about-link">📚 Google SEO Docs</a>
+          <a href="https://search.google.com/search-console" target="_blank" class="about-link">📊 Search Console</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Save Button -->
+    <button id="save-btn" class="save-btn">💾 Save Settings</button>
+    <div id="save-msg" class="save-msg" style="display:none">✅ Settings saved successfully!</div>
+
+  </main>
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>
